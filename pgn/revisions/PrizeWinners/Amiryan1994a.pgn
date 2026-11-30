@@ -23,9 +23,10 @@ $1 8. Ke8 $1 (8. Ke7 $2 Kc7) 8... Kc7 9. Ke7 $1 Kc8 10. Kd6 Kd8 11. Bf5 1-0
 [Result "1-0"]
 [FEN "6k1/2p5/6K1/1p1P4/1p5B/8/8/8 w - - 0 1"]
 
-{correction: Hergert=V beatochess 21/11/2025.} 1. Be7 $1 (1. Be1 $2 b3 2. Bc3
-Kf8 3. Kf6 Ke8 4. Ke6 Kd8 $11) 1... b3 2. Ba3 b4 3. Bb2 Kf8 4. Kf6 Ke8 5. Ke6
-Kd8 6. Bd4 $1 (6. Be5 $2 Kc8 $11) 6... Kc8 (6... Ke8 7. Bf6 $1 $18) 7. Ke7 Kb8
-$1 (7... Kb7 8. Kd7 $18) 8. Kd8 $1 (8. Kd7 $2 Kb7 $11) 8... Kb7 9. Kd7 $1 Kb8 (
-9... b2 10. Bxb2 Kb6 11. Bd4+ Kb5 12. Kxc7 $18) 10. Kc6 1-0
+{(EG#10828).. Correction: Hergert=V beatochess no.14 11/2025 (web).} 1. Be7 $1
+(1. Be1 $2 b3 2. Bc3 Kf8 3. Kf6 Ke8 4. Ke6 Kd8 $11) 1... b3 2. Ba3 b4 3. Bb2
+Kf8 4. Kf6 Ke8 5. Ke6 Kd8 6. Bd4 $1 (6. Be5 $2 Kc8 $11) 6... Kc8 (6... Ke8 7.
+Bf6 $1 $18) 7. Ke7 Kb8 $1 (7... Kb7 8. Kd7 $18) 8. Kd8 $1 (8. Kd7 $2 Kb7 $11) 
+8... Kb7 9. Kd7 $1 Kb8 (9... b2 10. Bxb2 Kb6 11. Bd4+ Kb5 12. Kxc7 $18) 10. Kc6
+1-0
 
